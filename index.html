@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simba's Café | Cafeteria artesanal, doces frescos e ambiente acolhedor</title>
+<meta name="description" content="Simba's Café: cafés especiais, croissants e sobremesas feitos todos os dias, em um ambiente aconchegante. Peça online ou venha nos visitar.">
+<meta property="og:title" content="Simba's Café">
+<meta property="og:description" content="Cafés especiais, doces frescos e momentos que valem a pausa.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#3b2418">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☕</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,500;9..144,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"CafeOrCoffeeShop","name":"Simba's Café","servesCuisine":"Café, padaria, sobremesas","address":{"@type":"PostalAddress","streetAddress":"Rua das Acácias, 123","addressLocality":"Sua Cidade","addressCountry":"BR"},"openingHours":["Mo-Fr 07:00-20:00","Sa-Su 08:00-21:00"]}
+</script>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="header" id="topo">
+  <div class="container nav">
+    <a href="#inicio" class="logo" aria-label="Simba's Café - início">
+      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 9h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V9z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 2c-1 1.5 1 2.5 0 4M12 2c-1 1.5 1 2.5 0 4"/></svg>
+      <span>Simba's <em>Café</em></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+    <nav id="menu" class="menu">
+      <a href="#inicio">Início</a>
+      <a href="#cardapio">Cardápio</a>
+      <a href="#sobre">Sobre nós</a>
+      <a href="#localizacao">Localização</a>
+      <a href="#contato">Contato</a>
+      <a href="#pedido" class="btn btn-primary btn-sm" data-order>Peça Online</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<!-- ============ HERO ============ -->
+<section class="hero" id="inicio">
+  <div class="container hero-grid">
+    <div class="hero-text">
+      <p class="script">Seja bem-vindo ao Simba's</p>
+      <h1>Mais que café,<br>um bom lugar para ficar.</h1>
+      <p class="lead">Café de grãos selecionados, pães e doces assados na hora, e uma mesa esperando por você. Venha relaxar, trabalhar ou encontrar quem você gosta.</p>
+      <div class="btns">
+        <a href="#cardapio" class="btn btn-primary">Conheça nosso cardápio</a>
+        <a href="#pedido" class="btn btn-outline" data-order>Faça seu pedido</a>
+      </div>
+    </div>
+    <div class="hero-img">
+      <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1000&q=80" alt="Cappuccino com arte de leite em xícara de cerâmica" fetchpriority="high" width="1000" height="1250">
+      <div class="badge"><strong>4,9 ★</strong><span>+2.000 avaliações</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DIFERENCIAIS ============ -->
+<section class="perks" aria-label="Nossos diferenciais">
+  <div class="container perks-grid">
+    <div class="perk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c4 2 6 6 5 10-4 1-8-1-9-5 1-2 2.500-4 4-5z"/><path d="M8 20c1-5 4-8 8-10"/></svg><div><h3>Grãos selecionados</h3><p>De pequenos produtores</p></div></div>
+    <div class="perk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9h11v4a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4V9z"/><path d="M16 10h1a2 2 0 0 1 0 4h-1M9 3v3M12 3v3"/></svg><div><h3>Baristas especializados</h3><p>Preparo feito com técnica</p></div></div>
+    <div class="perk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8c-3-3-8-1-7 4 1 5 5 8 7 8s6-3 7-8c1-5-4-7-7-4z"/><path d="M12 8c0-2 1-3 3-4"/></svg><div><h3>Ingredientes frescos</h3><p>Tudo feito no dia</p></div></div>
+    <div class="perk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9H4z"/><path d="M10 20v-5h4v5"/></svg><div><h3>Ambiente aconchegante</h3><p>Wi-Fi e espaço para todos</p></div></div>
+  </div>
+</section>
+
+<!-- ============ DESTAQUES ============ -->
+<section class="section" id="cardapio">
+  <div class="container">
+    <div class="sec-head"><h2>Destaques do cardápio</h2><p>Feitos com carinho, servidos na hora.</p></div>
+    <div class="cards" id="featured"></div>
+  </div>
+</section>
+
+<!-- ============ SOBRE ============ -->
+<section class="section alt" id="sobre">
+  <div class="container about">
+    <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1100&q=75" alt="Interior aconchegante da cafeteria com mesas de madeira e plantas" loading="lazy" width="1100" height="780">
+    <div>
+      <h2>Uma cafeteria para quem ama café</h2>
+      <p>O Simba's nasceu de uma ideia simples: servir o café que a gente gostaria de tomar todo dia. Começamos pequenos, com uma máquina, uma receita de bolo da família e muita vontade de receber bem.</p>
+      <p>Hoje torramos em lotes pequenos, assamos pela manhã e deixamos a porta aberta para quem quer uma pausa. Aqui, ninguém tem pressa.</p>
+      <a href="#sobre" class="btn btn-primary" id="storyBtn">Conheça nossa história</a>
+      <p class="story" id="story" hidden>Em 2016, a família Silva abriu uma portinha de 20 m² com cinco mesas. A fila na calçada nos obrigou a crescer, mas a receita continua a mesma: grão bom, mão cuidadosa e atendimento de casa.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MAIS VENDIDOS ============ -->
+<section class="section" id="maisvendidos">
+  <div class="container">
+    <div class="sec-head"><h2>Os mais pedidos</h2><p>Os favoritos de quem já nos visitou.</p></div>
+    <div class="cards three" id="best"></div>
+  </div>
+</section>
+
+<!-- ============ DEPOIMENTOS ============ -->
+<section class="section alt" id="avaliacoes">
+  <div class="container">
+    <div class="sec-head"><h2>O que dizem nossos clientes</h2></div>
+    <div class="testi">
+      <button class="arrow" id="prev" aria-label="Depoimento anterior">‹</button>
+      <figure class="quote" id="quote" aria-live="polite"></figure>
+      <button class="arrow" id="next" aria-label="Próximo depoimento">›</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LOCALIZAÇÃO ============ -->
+<section class="section" id="localizacao">
+  <div class="container loc">
+    <div>
+      <h2>Venha nos visitar</h2>
+      <p>Pare por aqui para um café, fique para uma conversa. Estamos de portas abertas.</p>
+      <ul class="info">
+        <li><strong>Endereço</strong>Rua das Acácias, 123 – Centro, Sua Cidade</li>
+        <li><strong>Segunda a sexta</strong>07h às 20h</li>
+        <li><strong>Sábado e domingo</strong>08h às 21h</li>
+      </ul>
+      <a class="btn btn-primary" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=cafeteria">Abrir no Google Maps</a>
+    </div>
+    <div class="loc-imgs">
+      <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=700&q=75" alt="Fachada de cafeteria com mesas na calçada" loading="lazy" width="700" height="900">
+      <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=75" alt="Xícara de café sobre a mesa" loading="lazy" width="700" height="900">
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer" id="contato">
+  <div class="container foot-grid">
+    <div>
+      <a href="#inicio" class="logo light"><span>Simba's <em>Café</em></span></a>
+      <p>Café de verdade, feito com cuidado desde 2016.</p>
+      <div class="social">
+        <a href="#" aria-label="Instagram">IG</a><a href="#" aria-label="Facebook">FB</a><a href="#" aria-label="TikTok">TT</a>
+      </div>
+    </div>
+    <div><h4>Navegação</h4><a href="#inicio">Início</a><a href="#cardapio">Cardápio</a><a href="#sobre">Sobre nós</a><a href="#localizacao">Localização</a></div>
+    <div><h4>Contato</h4><a href="tel:+5514997600897">(14) 99760-0897</a><a href="mailto:ola@simbascafe.com">ola@simbascafe.com</a><span>Rua das Acácias, 123</span></div>
+    <form id="news" novalidate>
+      <h4>Receba novidades</h4>
+      <p>Ofertas e novos sabores no seu e-mail.</p>
+      <div class="field"><input type="email" id="email" placeholder="Seu e-mail" aria-label="Seu e-mail" required><button class="btn btn-caramel" type="submit">Assinar</button></div>
+      <small id="newsMsg" role="status"></small>
+    </form>
+  </div>
+  <p class="copy">© <span id="year">2026</span> Simba's Café. Todos os direitos reservados.</p>
+</footer>
+
+<!-- Modal de pedido -->
+<dialog id="modal">
+  <h3 id="mTitle">Seu pedido</h3>
+  <p id="mText"></p>
+  <div class="btns"><a class="btn btn-primary" id="mWhats" target="_blank" rel="noopener" href="#">Pedir pelo WhatsApp</a><button class="btn btn-outline" id="mClose">Fechar</button></div>
+</dialog>
+
+<script src="script.js" defer></script>
+</body>
+</html>
